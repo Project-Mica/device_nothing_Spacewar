@@ -237,6 +237,7 @@ PRODUCT_PACKAGES += \
     init.qti.kernel.sh \
     init.recovery.qcom.rc \
     init.target.rc \
+    netmgrd.rc \
     ueventd.qcom.rc
 
 # IPACM

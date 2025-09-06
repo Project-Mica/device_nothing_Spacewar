@@ -31,4 +31,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=Spacewar \
     SystemDevice=Spacewar \
     SystemName=Spacewar \
-    BuildFingerprint="Nothing/Spacewar/Spacewar:15/AQ3A.240929.001/2506101104:user/release-keys"
+    BuildFingerprint="Nothing/Spacewar/Spacewar:15/AQ3A.240929.001/2508042110:user/release-keys"

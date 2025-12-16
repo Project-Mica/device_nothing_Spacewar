@@ -21,6 +21,8 @@ DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay-mica
 
 PRODUCT_PACKAGES += \
+    SpacewarSettings \
+    SpacewarSystemUI \
     NcmTetheringOverlay
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
